@@ -18,7 +18,7 @@
 - Một Số Ảnh Về App
   
   Banner khi mở App Lên
-  <img width="202" height="367" alt="image" src="https://github.com/user-attachments/assets/7b00aba0-1ddc-405d-bbdf-94ea3597ee60" />
+  <img width="100" height="267" alt="image" src="https://github.com/user-attachments/assets/7b00aba0-1ddc-405d-bbdf-94ea3597ee60" />
 
   Giao Diện Chính
                        
