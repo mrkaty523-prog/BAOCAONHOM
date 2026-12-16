@@ -197,6 +197,7 @@ const productSchema = new mongoose.Schema({
   weight: { type: String, default: "", trim: true, maxlength: 80 },
   material: { type: String, default: "", trim: true, maxlength: 120 },
   imageUrl: { type: String, required: true, trim: true, maxlength: 2048 },
+  imageUrls: { type: [String], default: [] },
   featured: { type: Boolean, default: false },
   active: { type: Boolean, default: true },
 }, { timestamps: true });
@@ -364,6 +365,9 @@ function productJson(product) {
     weight: product.weight,
     material: product.material,
     image_url: product.imageUrl,
+    image_urls: Array.isArray(product.imageUrls) && product.imageUrls.length
+      ? product.imageUrls
+      : [product.imageUrl],
     featured: product.featured,
     active: product.active,
     created_at: product.createdAt,
@@ -612,10 +616,10 @@ function validProductInput(body, partial = false) {
   const allowedCategories = ["Vàng", "Bạc", "Kim cương & đá quý", "Vàng miếng", "Nhẫn tròn", "Trang sức"];
   const allowedProductTypes = ["Vàng miếng", "Nhẫn tròn", "Dây chuyền", "Vòng", "Lắc tay", "Nhẫn", "Bông tai", "Mặt dây chuyền", "Khác"];
   const value = {};
-  const fields = ["name", "category", "product_type", "price", "description", "weight", "material", "image_url", "featured", "active"];
+  const fields = ["name", "category", "product_type", "price", "description", "weight", "material", "image_url", "image_urls", "featured", "active"];
 
   for (const field of fields) {
-    if (body[field] === undefined && (partial || field === "product_type")) continue;
+    if (body[field] === undefined && (partial || field === "product_type" || field === "image_urls")) continue;
     if (field === "name" && typeof body[field] === "string" && body[field].trim().length >= 2 && body[field].trim().length <= 120) {
       value.name = body[field].trim();
     } else if (field === "category" && allowedCategories.includes(body[field])) {
@@ -629,6 +633,10 @@ function validProductInput(body, partial = false) {
     } else if (field === "image_url" && typeof body[field] === "string" &&
       (/^https?:\/\//i.test(body[field].trim()) || /^\/uploads\/products\/[a-f0-9]{32}\.(?:jpg|png|webp)$/i.test(body[field].trim()))) {
       value.imageUrl = body[field].trim();
+    } else if (field === "image_urls" && Array.isArray(body[field]) && body[field].length <= 10 &&
+      body[field].every((url) => typeof url === "string" && url.length <= 2048 &&
+        (/^https?:\/\//i.test(url.trim()) || /^\/uploads\/products\/[a-f0-9]{32}\.(?:jpg|png|webp)$/i.test(url.trim())))) {
+      value.imageUrls = body[field].map((url) => url.trim());
     } else if (["featured", "active"].includes(field) && typeof body[field] === "boolean") {
       value[field] = body[field];
     } else {
@@ -1177,6 +1185,28 @@ app.post("/api/reviews", requireAuth, async (req, res, next) => {
     });
     publishChange("reviews");
     res.status(201).json({ review: reviewJson(review) });
+  } catch (error) {
+    next(error);
+  }
+});
+
+// PUT /api/reviews/:reviewId: chỉ chủ đánh giá đã đăng nhập được sửa số sao và bình luận.
+app.put("/api/reviews/:reviewId", requireAuth, async (req, res, next) => {
+  try {
+    if (!validObjectId(req.params.reviewId)) return sendError(res, 400, "Mã đánh giá không hợp lệ.");
+    const rating = Number(req.body.rating);
+    const comment = typeof req.body.comment === "string" ? req.body.comment.trim() : "";
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5 || !comment || comment.length > 2000) {
+      return sendError(res, 400, "Số sao hoặc bình luận không hợp lệ.");
+    }
+    const review = await JewelryReview.findOneAndUpdate(
+      { _id: req.params.reviewId, userId: req.user._id },
+      { rating, comment },
+      { new: true, runValidators: true },
+    );
+    if (!review) return sendError(res, 404, "Không tìm thấy đánh giá của bạn.");
+    publishChange("reviews");
+    res.json({ review: reviewJson(review) });
   } catch (error) {
     next(error);
   }
