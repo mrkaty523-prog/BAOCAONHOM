@@ -16,17 +16,18 @@
 + xem tin tức mới khi Admin đăng
 + tìm kiếm sản phẩm
 - Một Số Ảnh Về App
-                        Banner khi mở App Lên
+  
+  Banner khi mở App Lên
   <img width="202" height="367" alt="image" src="https://github.com/user-attachments/assets/7b00aba0-1ddc-405d-bbdf-94ea3597ee60" />
 
-
-                        Giao diện chính
+  Giao Diện Chính
+                       
   <img width="397" height="803" alt="image" src="https://github.com/user-attachments/assets/1aa20dd1-8aba-4325-965a-b15479e42c66" />
 
+ Trang chi tiết & Đánh Giá
+                       
+  <img width="428" height="811" alt="image" src="https://github.com/user-attachments/assets/4af73477-a9e7-4f69-9d31-94312ca66b48" /> <img width="552" height="443" alt="image" src="https://github.com/user-attachments/assets/e9d1d1ff-eeea-4593-b6af-6b06103bc3e3" />
 
-                        Trang chi tiết & Đánh Giá
-  <img width="428" height="811" alt="image" src="https://github.com/user-attachments/assets/4af73477-a9e7-4f69-9d31-94312ca66b48" />
-<img width="552" height="443" alt="image" src="https://github.com/user-attachments/assets/e9d1d1ff-eeea-4593-b6af-6b06103bc3e3" />
 
 
 
