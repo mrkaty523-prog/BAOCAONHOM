@@ -26,11 +26,8 @@
 
  Trang chi tiết & Đánh Giá
                        
-  <img width="428" height="811" alt="image" src="https://github.com/user-attachments/assets/4af73477-a9e7-4f69-9d31-94312ca66b48" /> <img width="552" height="443" alt="image" src="https://github.com/user-attachments/assets/e9d1d1ff-eeea-4593-b6af-6b06103bc3e3" />
+  <img width="552" height="443" alt="image" src="https://github.com/user-attachments/assets/4af73477-a9e7-4f69-9d31-94312ca66b48" /> <img width="552" height="443" alt="image" src="https://github.com/user-attachments/assets/e9d1d1ff-eeea-4593-b6af-6b06103bc3e3" />
 
 
-
-
-
-                        Trang Quản Trị
+  Trang Quản Trị
   <img width="441" height="797" alt="image" src="https://github.com/user-attachments/assets/d7aae8ec-ab6c-4fea-ad0d-e1da3c9e5117" />
