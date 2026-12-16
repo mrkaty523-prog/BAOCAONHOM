@@ -15,19 +15,32 @@
 + Xác nhận đơn đã giao thành công
 + xem tin tức mới khi Admin đăng
 + tìm kiếm sản phẩm
-- Một Số Ảnh Về App
-  
-  Banner khi mở App Lên
-  <img width="100" height="267" alt="image" src="https://github.com/user-attachments/assets/7b00aba0-1ddc-405d-bbdf-94ea3597ee60" />
 
-  Giao Diện Chính
-                       
-  <img width="397" height="803" alt="image" src="https://github.com/user-attachments/assets/1aa20dd1-8aba-4325-965a-b15479e42c66" />
+Hướng Dẫn Cách Dùng khi Tải
+Cần Tạo ra môi trường .env cho Folder backend và Folder GOLDEN_DIAMOND
 
- Trang chi tiết & Đánh Giá
-                       
-  <img width="552" height="443" alt="image" src="https://github.com/user-attachments/assets/4af73477-a9e7-4f69-9d31-94312ca66b48" /> <img width="552" height="443" alt="image" src="https://github.com/user-attachments/assets/e9d1d1ff-eeea-4593-b6af-6b06103bc3e3" />
+- Chạy trên máy tính những lệnh này trc
+git clone https://github.com/mrkaty523-prog/BAOCAONHOM.git
+cd BAOCAONHOM
+Copy-Item BACKEND\.env.example BACKEND\.env
+Copy-Item GOLDEN_DIAMOND\.env.example GOLDEN_DIAMOND\.env
 
+- Mở BACKEND\.env, cấu hình MONGODB_URI cho MongoDB của họ. Sau đó mở hai cửa sổ PowerShell:
+cd BACKEND
+npm install
+npm start
+cd GOLDEN_DIAMOND
+npm install
+npm run web
 
-  Trang Quản Trị
-  <img width="441" height="797" alt="image" src="https://github.com/user-attachments/assets/d7aae8ec-ab6c-4fea-ad0d-e1da3c9e5117" />
+- Backend mặc định chạy cổng 4000; có thể kiểm tra tại http://localhost:4000/api/health. MongoDB local dùng được với URI mẫu; nếu dùng Atlas thì cần thay URI bằng chuỗi kết nối của Atlas.
+
+- Chạy trên điện thoại
+Thay npm run web bằng:
+npx expo start --lan
+
+- Tài khoản quản trị và lưu ý:
+Người dùng đăng ký tài khoản trong app. Muốn cấp quyền admin, thêm email vào ADMIN_EMAILS trong BACKEND\.env rồi khởi động lại backend, hoặc cấp quyền trong MongoDB theo README.
+Không gửi file .env hoặc thông tin MongoDB cho người khác; mỗi người nên dùng cấu hình và database riêng, trừ khi nhóm chủ động triển khai một backend/database dùng chung.
+Tải source về chưa phải app cài sẵn cho khách thông thường. Muốn ai cũng cài không cần chạy lệnh thì cần build và phát hành app, đồng thời triển khai backend/database truy cập qua Internet.
+Thanh toán trong dự án hiện là demo, không thu tiền thật.
