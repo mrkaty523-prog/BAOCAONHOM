@@ -44,3 +44,11 @@ Người dùng đăng ký tài khoản trong app. Muốn cấp quyền admin, th
 Không gửi file .env hoặc thông tin MongoDB cho người khác; mỗi người nên dùng cấu hình và database riêng, trừ khi nhóm chủ động triển khai một backend/database dùng chung.
 Tải source về chưa phải app cài sẵn cho khách thông thường. Muốn ai cũng cài không cần chạy lệnh thì cần build và phát hành app, đồng thời triển khai backend/database truy cập qua Internet.
 Thanh toán trong dự án hiện là demo, không thu tiền thật.
+
+- Một Số Hình Ảnh App:
+giao diện chính
+  <img width="395" height="775" alt="image" src="https://github.com/user-attachments/assets/d3069ab0-397b-4a8f-a62e-70d7f8e148e8" />
+
+Trang Chi Tiết Sản Phẩm & Đánh Giá
+<img width="395" height="782" alt="image" src="https://github.com/user-attachments/assets/3efb065c-436d-4fe5-8dd5-5b08a8e370be" /><img width="395" height="776" alt="image" src="https://github.com/user-attachments/assets/3cc1e308-906e-47a3-9472-b4ab73c2603f" />
+
