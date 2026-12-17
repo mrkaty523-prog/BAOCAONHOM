@@ -69,3 +69,36 @@ Trang  Đánh Giá
 
 <img width="977" height="835" alt="image" src="https://github.com/user-attachments/assets/7051006a-c1b9-4e00-abe9-fcd4b27a04e6" />
 
+
+
+
+Trang Tìm Kiếm
+
+
+
+<img width="981" height="840" alt="image" src="https://github.com/user-attachments/assets/7ba0087e-9183-4158-b126-a86d057ddd89" />
+
+
+
+
+Trang Giỏ Hàng
+
+
+
+<img width="993" height="842" alt="image" src="https://github.com/user-attachments/assets/0275759b-fa0f-4c29-811c-08e6d608f3eb" />
+
+
+
+Trading Tin Tức
+
+
+
+<img width="982" height="838" alt="image" src="https://github.com/user-attachments/assets/4dbdc1e1-c681-4410-8347-99257848e3e0" />
+
+
+
+Trading Tài Khoản
+
+
+
+<img width="982" height="838" alt="image" src="https://github.com/user-attachments/assets/cf5f2792-33e6-441b-aae0-2b20e748f032" />
