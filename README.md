@@ -89,7 +89,7 @@ Trang Giỏ Hàng
 
 
 
-Trading Tin Tức
+Trang Tin Tức
 
 
 
@@ -97,7 +97,7 @@ Trading Tin Tức
 
 
 
-Trading Tài Khoản
+Trang Tài Khoản
 
 
 
