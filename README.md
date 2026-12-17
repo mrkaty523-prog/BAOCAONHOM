@@ -48,7 +48,8 @@ Thanh toán trong dự án hiện là demo, không thu tiền thật.
 - Một Số Hình Ảnh App:
 giao diện chính
 
-  <img width="395" height="775" alt="image" src="https://github.com/user-attachments/assets/d3069ab0-397b-4a8f-a62e-70d7f8e148e8" />
+ <img width="982" height="841" alt="image" src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" />
+
 
 Trang Chi Tiết Sản Phẩm & Đánh Giá
 
