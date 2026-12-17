@@ -46,16 +46,26 @@ Tải source về chưa phải app cài sẵn cho khách thông thường. Muố
 Thanh toán trong dự án hiện là demo, không thu tiền thật.
 
 - Một Số Hình Ảnh App:
+
 giao diện chính
+
+
 
  <img width="982" height="841" alt="image" src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" />
 
 
-Trang Chi Tiết Sản Phẩm & Đánh Giá
 
-<img width="395" height="782" alt="image" src="https://github.com/user-attachments/assets/3efb065c-436d-4fe5-8dd5-5b08a8e370be" />
+Trang Chi Tiết Sản Phẩm 
+
+
+
+<img width="978" height="840" alt="image" src="https://github.com/user-attachments/assets/b0042522-4ae0-4951-8b1f-1724792a5fa3" />
+
 
 
 Trang  Đánh Giá
-<img width="395" height="776" alt="image" src="https://github.com/user-attachments/assets/3cc1e308-906e-47a3-9472-b4ab73c2603f" />
+
+
+
+<img width="977" height="835" alt="image" src="https://github.com/user-attachments/assets/7051006a-c1b9-4e00-abe9-fcd4b27a04e6" />
 
