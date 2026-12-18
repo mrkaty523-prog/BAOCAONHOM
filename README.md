@@ -51,7 +51,7 @@ giao diện chính
 
 
 
- <img width="982" height="841" alt="image" src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" />
+ <img width="80%"  alt="image" src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" />
 
 
 
