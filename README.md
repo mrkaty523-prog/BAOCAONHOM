@@ -49,37 +49,38 @@ Thanh toán trong dự án hiện là demo, không thu tiền thật.
 
  - 📱 Một Số Hình Ảnh App
 
+
+<h3 align="center">Giao diện chính</h3>
 <p align="center">
-  <b>Giao diện chính</b><br/>
-  <img width="90%" alt="Giao diện chính" src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" />
+  <img src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" alt="Giao diện chính" width="85%" />
 </p>
 
+<h3 align="center">Trang Chi Tiết Sản Phẩm</h3>
 <p align="center">
-  <b>Trang Chi Tiết Sản Phẩm</b><br/>
-  <img width="90%" alt="Trang Chi Tiết Sản Phẩm" src="https://github.com/user-attachments/assets/b0042522-4ae0-4951-8b1f-1724792a5fa3" />
+  <img src="https://github.com/user-attachments/assets/b0042522-4ae0-4951-8b1f-1724792a5fa3" alt="Trang Chi Tiết Sản Phẩm" width="85%" />
 </p>
 
+<h3 align="center">Trang Đánh Giá</h3>
 <p align="center">
-  <b>Trang Đánh Giá</b><br/>
-  <img width="90%" alt="Trang Đánh Giá" src="https://github.com/user-attachments/assets/7051006a-c1b9-4e00-abe9-fcd4b27a04e6" />
+  <img src="https://github.com/user-attachments/assets/7051006a-c1b9-4e00-abe9-fcd4b27a04e6" alt="Trang Đánh Giá" width="85%" />
 </p>
 
+<h3 align="center">Trang Tìm Kiếm</h3>
 <p align="center">
-  <b>Trang Tìm Kiếm</b><br/>
-  <img width="90%" alt="Trang Tìm Kiếm" src="https://github.com/user-attachments/assets/7ba0087e-9183-4158-b126-a86d057ddd89" />
+  <img src="https://github.com/user-attachments/assets/7ba0087e-9183-4158-b126-a86d057ddd89" alt="Trang Tìm Kiếm" width="85%" />
 </p>
 
+<h3 align="center">Trang Giỏ Hàng</h3>
 <p align="center">
-  <b>Trang Giỏ Hàng</b><br/>
-  <img width="90%" alt="Trang Giỏ Hàng" src="https://github.com/user-attachments/assets/0275759b-fa0f-4c29-811c-08e6d608f3eb" />
+  <img src="https://github.com/user-attachments/assets/0275759b-fa0f-4c29-811c-08e6d608f3eb" alt="Trang Giỏ Hàng" width="85%" />
 </p>
 
+<h3 align="center">Trang Tin Tức</h3>
 <p align="center">
-  <b>Trang Tin Tức</b><br/>
-  <img width="90%" alt="Trang Tin Tức" src="https://github.com/user-attachments/assets/4dbdc1e1-c681-4410-8347-99257848e3e0" />
+  <img src="https://github.com/user-attachments/assets/4dbdc1e1-c681-4410-8347-99257848e3e0" alt="Trang Tin Tức" width="85%" />
 </p>
 
+<h3 align="center">Trang Tài Khoản</h3>
 <p align="center">
-  <b>Trang Tài Khoản</b><br/>
-  <img width="90%" alt="Trang Tài Khoản" src="https://github.com/user-attachments/assets/cf5f2792-33e6-441b-aae0-2b20e748f032" />
+  <img src="https://github.com/user-attachments/assets/cf5f2792-33e6-441b-aae0-2b20e748f032" alt="Trang Tài Khoản" width="85%" />
 </p>
