@@ -45,51 +45,41 @@ Không gửi file .env hoặc thông tin MongoDB cho người khác; mỗi ngư�
 Tải source về chưa phải app cài sẵn cho khách thông thường. Muốn ai cũng cài không cần chạy lệnh thì cần build và phát hành app, đồng thời triển khai backend/database truy cập qua Internet.
 Thanh toán trong dự án hiện là demo, không thu tiền thật.
 
-- Một Số Hình Ảnh App:
+
+
+ - 📱 Một Số Hình Ảnh App
 
 <p align="center">
   <b>Giao diện chính</b><br/>
-  <img width="80%" alt="Giao diện chính" src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" />
+  <img width="90%" alt="Giao diện chính" src="https://github.com/user-attachments/assets/9888b8b8-5136-489c-ae8a-e5b24545ca50" />
 </p>
-
-<br/>
 
 <p align="center">
   <b>Trang Chi Tiết Sản Phẩm</b><br/>
-  <img width="80%" alt="Trang Chi Tiết Sản Phẩm" src="https://github.com/user-attachments/assets/b0042522-4ae0-4951-8b1f-1724792a5fa3" />
+  <img width="90%" alt="Trang Chi Tiết Sản Phẩm" src="https://github.com/user-attachments/assets/b0042522-4ae0-4951-8b1f-1724792a5fa3" />
 </p>
-
-<br/>
 
 <p align="center">
   <b>Trang Đánh Giá</b><br/>
-  <img width="80%" alt="Trang Đánh Giá" src="https://github.com/user-attachments/assets/7051006a-c1b9-4e00-abe9-fcd4b27a04e6" />
+  <img width="90%" alt="Trang Đánh Giá" src="https://github.com/user-attachments/assets/7051006a-c1b9-4e00-abe9-fcd4b27a04e6" />
 </p>
-
-<br/>
 
 <p align="center">
   <b>Trang Tìm Kiếm</b><br/>
-  <img width="80%" alt="Trang Tìm Kiếm" src="https://github.com/user-attachments/assets/7ba0087e-9183-4158-b126-a86d057ddd89" />
+  <img width="90%" alt="Trang Tìm Kiếm" src="https://github.com/user-attachments/assets/7ba0087e-9183-4158-b126-a86d057ddd89" />
 </p>
-
-<br/>
 
 <p align="center">
   <b>Trang Giỏ Hàng</b><br/>
-  <img width="80%" alt="Trang Giỏ Hàng" src="https://github.com/user-attachments/assets/0275759b-fa0f-4c29-811c-08e6d608f3eb" />
+  <img width="90%" alt="Trang Giỏ Hàng" src="https://github.com/user-attachments/assets/0275759b-fa0f-4c29-811c-08e6d608f3eb" />
 </p>
-
-<br/>
 
 <p align="center">
   <b>Trang Tin Tức</b><br/>
-  <img width="80%" alt="Trang Tin Tức" src="https://github.com/user-attachments/assets/4dbdc1e1-c681-4410-8347-99257848e3e0" />
+  <img width="90%" alt="Trang Tin Tức" src="https://github.com/user-attachments/assets/4dbdc1e1-c681-4410-8347-99257848e3e0" />
 </p>
-
-<br/>
 
 <p align="center">
   <b>Trang Tài Khoản</b><br/>
-  <img width="80%" alt="Trang Tài Khoản" src="https://github.com/user-attachments/assets/cf5f2792-33e6-441b-aae0-2b20e748f032" />
+  <img width="90%" alt="Trang Tài Khoản" src="https://github.com/user-attachments/assets/cf5f2792-33e6-441b-aae0-2b20e748f032" />
 </p>
